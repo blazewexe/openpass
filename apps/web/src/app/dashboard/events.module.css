@@ -195,10 +195,11 @@
 	gap: var(--card-gap);
 	height: var(--card-height);
 	padding: var(--card-pad);
-	border: 1px solid var(--perforation);
+	border: 1px solid var(--card-edge);
 	border-radius: var(--radius-l);
 	background: var(--surface);
 	transition: border-color var(--motion);
+	box-shadow: var(--shadow-card);
 }
 
 /* The whole card answers the pointer, so it reads as one thing to act on;

@@ -489,9 +489,10 @@
 	flex: 1 1 auto;
 	flex-direction: column;
 	padding: var(--space-2xs) var(--space-m) var(--space-m);
-	border: 1px solid var(--perforation);
+	border: 1px solid var(--card-edge);
 	border-radius: var(--radius-l);
 	background: var(--surface);
+	box-shadow: var(--shadow-card);
 }
 
 /* Full width at the foot of the card, like the mockup. Present but not yet
