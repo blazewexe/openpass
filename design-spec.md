@@ -53,7 +53,7 @@ The designs an organizer picks for a ticket's pass: Classic (the pass colours ab
 
 ### Dashboard backdrop and cards
 
-Behind every dashboard screen (`/dashboard` and below): a dot grid with a soft green glow at the top corners, fading out toward the bottom of the window. It fills the space between cards so each card reads as its own block. It is only ever behind the page, never inside a card, and the public pages don't use it.
+Behind every dashboard screen (`/dashboard` and below) and the public event page (`/event/{slug}`): a dot grid with a soft green glow at the top corners, fading out toward the bottom of the window. It fills the space between cards so each card reads as its own block. It is only ever behind the page, never inside a card. The other public pages (home, legal, sign-in) don't use it.
 
 All of it is mixed from the colours above, so it follows the theme:
 
@@ -73,7 +73,9 @@ All of it is mixed from the colours above, so it follows the theme:
 |---|---|---|
 | Display | Bricolage Grotesque | H1, H2, H3 |
 | Body | IBM Plex Sans | All other text, including numbers and currency symbols |
-| Mono | IBM Plex Mono | Ticket codes, IDs, tokens, and the dates and counts on event cards and filters |
+| Mono | IBM Plex Mono | Ticket codes, IDs, tokens, the dates and counts on event cards and filters, and card labels on the public event page |
+
+**Card labels** on the public event page ("ABOUT EVENT", "HOSTED BY") are Caption in IBM Plex Mono, weight 500, uppercase, letter-spacing 0.08em, in `muted`. The words are written in sentence case in the markup and made uppercase by style, so screen readers don't spell them out letter by letter.
 
 | Style | Desktop | Tablet | Mobile | Line height | Weight |
 |---|---|---|---|---|---|
