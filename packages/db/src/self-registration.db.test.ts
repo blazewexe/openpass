@@ -217,6 +217,8 @@ test("a visitor registers for a free ticket, once per email", {
 		ticket_code: first.ticket_code,
 		outcome: "exists",
 		send_pass: false,
+		attendee_name: "Ananya",
+		attendee_email: email,
 	});
 });
 
@@ -422,7 +424,9 @@ test("group booking: within the ticket's limit and the places left", {
 		await outcome(book(off, guest(), { quantity: 2 })),
 		"registration: too many",
 	);
-	const e = await event({ perBooking: 5, ticketCapacity: 4 });
+	// Four places, at most four in one booking (a limit can't pass the
+	// ticket's own places).
+	const e = await event({ perBooking: 4, ticketCapacity: 4 });
 	assert.equal(
 		await outcome(book(e, guest(), { quantity: 6 })),
 		"registration: too many",
